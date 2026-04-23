@@ -1,0 +1,5 @@
+.build/
+FingerPencil.app/
+.DS_Store
+*.o
+*.d
